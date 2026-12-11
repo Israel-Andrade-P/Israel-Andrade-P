@@ -43,8 +43,8 @@ AWS · Docker · Kafka · Microservices
 
 ### 🚀 Projects
 
-- [My Shopping App](https://github.com/Israel-Andrade-P/my-shopping-app) — A shopping application project.
-- [My First Website](https://github.com/Israel-Andrade-P/my-first-website) — One of my first web projects.
+- [Zel_Ecomm](https://github.com/Israel-Andrade-P/zel-ecomm) — A shopping application project.
+- [LogiTrack](https://github.com/Israel-Andrade-P/LogiTrack) — A microservices delivery tracking system
 
 See [all my repositories](https://github.com/Israel-Andrade-P?tab=repositories).
 
