@@ -14,16 +14,16 @@ I'm passionate about turning ideas into practical software and continuously impr
 
 [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Israel-Andrade-P&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
 
-### Projetos
+### Projects
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=Israel-Andrade-P&repo=pedrogithub2406.github.io&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=Israel-Andrade-P&repo=zel-ecomm&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
 
 
-### Linguagens utilizadas
+### Lnaguages
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Israel-Andrade-P&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 
-### Contatos
+### Contacts
 
 [<img src='https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white' alt='Linkedin' height='30'>](https://www.linkedin.com/in/israel-andrade-dev/)
 
