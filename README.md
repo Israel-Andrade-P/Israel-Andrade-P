@@ -10,20 +10,14 @@ Hello! I'm a Junior Backend Developer focused on building scalable and reliable 
 
 I'm passionate about turning ideas into practical software and continuously improving as a developer.
 
-### Details
+### GitHub stats
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=Israel-Andrade-P&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Israel-Andrade-P&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
 
 ### Projects
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=Israel-Andrade-P&repo=zel-ecomm&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+[![zel-ecomm](https://github-readme-stats.vercel.app/api/pin/?username=Israel-Andrade-P&repo=zel-ecomm&theme=dark)](https://github.com/Israel-Andrade-P/zel-ecomm)
 
+### Top languages
 
-### Lnaguages
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Israel-Andrade-P&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-
-### Contacts
-
-[<img src='https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white' alt='Linkedin' height='30'>](https://www.linkedin.com/in/israel-andrade-dev/)
-
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Israel-Andrade-P&layout=compact&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
