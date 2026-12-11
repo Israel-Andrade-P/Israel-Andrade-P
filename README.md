@@ -1,23 +1,54 @@
-###### About me
+<h1 align="center">Hi, I'm Israel Andrade 👋</h1>
 
-Hello! I'm a Junior Backend Developer focused on building scalable and reliable applications.
+<p align="center">
+  Junior Backend Developer · Java & Spring Boot · Building reliable web applications
+</p>
 
-💻 Mainly working with Java, Spring Boot, PostgreSQL, and REST APIs
-☁️ Exploring AWS, Docker, Kafka, and microservices
-🌐 Experience building full-stack applications with React and TypeScript
-🚀 Currently improving my backend architecture, system design, and cloud skills
-📚 Always learning, building projects, and exploring new technologies
+<p align="center">
+  <a href="https://www.linkedin.com/in/israel-andrade-dev/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="Connect with me on LinkedIn">
+  </a>
+  <a href="https://github.com/Israel-Andrade-P">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-181717?style=for-the-badge&logo=github" alt="Explore my GitHub">
+  </a>
+</p>
 
-I'm passionate about turning ideas into practical software and continuously improving as a developer.
+---
 
-### GitHub stats
+### 👨‍💻 About me
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Israel-Andrade-P&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+I'm a junior backend developer focused on building scalable, reliable applications and learning how to design them well.
 
-### Projects
+- ☕ Building backend services with **Java**, **Spring Boot** and **Go**
+- 🗄️ Working with **PostgreSQL**, REST APIs, and relational data
+- 🌱 Exploring **AWS**, **Docker**, **Kafka**, and microservices
+- 🌐 I also have experience with **React** and **TypeScript**
+- 📚 Currently improving my skills in system design, backend architecture, and cloud development
 
-[![zel-ecomm](https://github-readme-stats.vercel.app/api/pin/?username=Israel-Andrade-P&repo=zel-ecomm&theme=dark)](https://github.com/Israel-Andrade-P/zel-ecomm)
+I enjoy turning ideas into practical software, learning by building, and making each project a little better than the last.
 
-### Top languages
+### 🧰 Technologies
 
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Israel-Andrade-P&layout=compact&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
+**Backend**  
+Java · Spring Boot · Go · REST APIs
+
+**Data**  
+PostgreSQL
+
+**Frontend**  
+React · TypeScript
+
+**Exploring**  
+AWS · Docker · Kafka · Microservices
+
+### 🚀 Projects
+
+- [My Shopping App](https://github.com/Israel-Andrade-P/my-shopping-app) — A shopping application project.
+- [My First Website](https://github.com/Israel-Andrade-P/my-first-website) — One of my first web projects.
+
+See [all my repositories](https://github.com/Israel-Andrade-P?tab=repositories).
+
+### 📫 Contact
+
+- LinkedIn: [linkedin.com/in/israel-andrade-dev](https://www.linkedin.com/in/israel-andrade-dev/)
+- GitHub: [@Israel-Andrade-P](https://github.com/Israel-Andrade-P)
